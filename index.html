@@ -3,124 +3,121 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PRITI GARG & ASSOCIATES | Elite Statutory Accounting & Tax Advisory</title>
+    <title>PRITI GARG & ASSOCIATES | Premium Statutory & Financial Jurisprudence</title>
     <style>
-        /* Elite Design System & Variable Configuration */
-        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; scroll-behavior: smooth; }
-        body { background-color: #f8fafc; color: #1e293b; line-height: 1.7; -webkit-font-smoothing: antialiased; }
-
-        /* Premium Top Notification Contact Grid */
-        .master-top-bar { background-color: #090d16; color: #cbd5e1; padding: 14px 6%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; font-size: 13px; border-bottom: 2px solid #d4af37; letter-spacing: 0.5px; }
-        .master-top-bar a { color: #d4af37; text-decoration: none; font-weight: 600; }
-        .master-top-bar .comms-block { display: flex; gap: 20px; flex-wrap: wrap; }
-
-        /* High-End Enterprise Navigation Bar */
-        nav { background-color: #0f172a; padding: 22px 6%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 10px 30px rgba(15,23,42,0.06); }
-        nav .brand-identity { color: #fff; font-size: 20px; font-weight: 800; letter-spacing: 1.5px; text-transform: uppercase; }
-        nav .brand-identity span { color: #d4af37; }
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; scroll-behavior: smooth; }
+        body { background-color: #fcfdfe; color: #111827; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+        .prestige-top-bar { background-color: #07090e; color: #a1a1aa; padding: 16px 8%; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; font-size: 13px; border-bottom: 1px solid rgba(229, 193, 88, 0.25); letter-spacing: 0.75px; }
+        .prestige-top-bar a { color: #e5c158; text-decoration: none; font-weight: 600; }
+        .prestige-comms { display: flex; gap: 30px; flex-wrap: wrap; }
+        nav { background-color: #0c0f16; padding: 24px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        nav .brand-signature { color: #fff; font-size: 19px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; }
+        nav .brand-signature span { color: #e5c158; font-weight: 400; }
         nav ul { list-style: none; display: flex; align-items: center; }
-        nav ul li { margin-left: 30px; }
-        nav ul li a { color: #94a3b8; text-decoration: none; font-size: 14px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px; transition: color 0.3s; }
-        nav ul li a:hover { color: #d4af37; }
-        .nav-prime-cta { background: linear-gradient(135deg, #d4af37 0%, #b89228 100%); color: #0f172a !important; padding: 10px 24px; border-radius: 4px; font-weight: 700 !important; box-shadow: 0 4px 15px rgba(212,175,55,0.2); }
-
-        /* Whiz-Inspired Majestic Hero Section */
-        .hero-billboard { background: linear-gradient(rgba(15, 23, 42, 0.92), rgba(30, 41, 59, 0.86)), url('https://unsplash.com') no-repeat center center/cover; padding: 120px 24px; text-align: center; color: white; }
-        .hero-billboard h1 { font-size: 50px; font-weight: 800; line-height: 1.2; margin-bottom: 20px; letter-spacing: -0.5px; }
-        .hero-billboard h1 span { color: #d4af37; }
-        .hero-billboard p { font-size: 19px; color: #94a3b8; margin-bottom: 40px; max-width: 750px; margin-left: auto; margin-right: auto; font-weight: 300; }
-        .hero-metrics { display: flex; justify-content: center; gap: 50px; margin-top: 50px; flex-wrap: wrap; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 30px; }
-        .metric-node h3 { font-size: 32px; color: #d4af37; font-weight: 700; }
-        .metric-node p { font-size: 13px; color: #cbd5e1; text-transform: uppercase; letter-spacing: 1px; margin: 0; }
-
-        /* Generic Layout Global Config */
-        .wrapper { max-width: 1200px; margin: auto; padding: 90px 24px; }
-        .section-header { text-align: center; margin-bottom: 60px; }
-        .section-tag { font-size: 12px; text-transform: uppercase; color: #d4af37; letter-spacing: 2px; font-weight: 700; margin-bottom: 10px; display: block; }
-        .section-heading { font-size: 36px; font-weight: 700; color: #0f172a; }
-        .section-heading::after { content: ''; display: block; width: 50px; height: 3px; background: #d4af37; margin: 15px auto 0; }
-
-        /* Institutional Service Grid (Anti-Copy Design) */
-        .practice-matrix { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px; }
-        .matrix-card { background: #fff; padding: 45px 35px; border-radius: 6px; box-shadow: 0 10px 30px rgba(15,23,42,0.02); border: 1px solid #e2e8f0; border-top: 4px solid #0f172a; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); }
-        .matrix-card:hover { transform: translateY(-8px); border-top-color: #d4af37; box-shadow: 0 20px 40px rgba(15,23,42,0.06); }
-        .matrix-card h3 { font-size: 21px; font-weight: 700; color: #0f172a; margin-bottom: 15px; }
-        .matrix-card p { color: #64748b; font-size: 15px; }
-
-        /* Chronological Operational Timeline Section */
-        .timeline-strip { background-color: #0f172a; color: white; }
-        .timeline-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-top: 50px; }
-        .timeline-step { background: rgba(255,255,255,0.02); border-left: 2px solid #d4af37; padding: 25px; border-radius: 4px; }
-        .timeline-step .step-num { font-size: 14px; font-weight: 700; color: #d4af37; text-transform: uppercase; margin-bottom: 10px; display: block; }
-        .timeline-step h4 { font-size: 18px; margin-bottom: 10px; font-weight: 600; }
-        .timeline-step p { font-size: 14px; color: #94a3b8; }
-
-        /* Split Frame Architecture for Profile vs Consultation Portal */
-        .gateway-split { display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; margin-top: 40px; align-items: start; }
-        .profile-canvas { background: linear-gradient(145deg, #1e293b 0%, #0f172a 100%); color: white; padding: 50px; border-radius: 6px; border: 1px solid rgba(212,175,55,0.1); }
-        .profile-canvas h3 { font-size: 28px; color: #d4af37; margin-bottom: 25px; }
-        .profile-canvas p { color: #cbd5e1; font-size: 15.5px; margin-bottom: 20px; font-weight: 300; }
-        
-        .portal-canvas { background: #fff; padding: 50px; border-radius: 6px; box-shadow: 0 10px 40px rgba(0,0,0,0.04); border: 1px solid #e2e8f0; }
-        .portal-canvas h3 { font-size: 24px; color: #0f172a; margin-bottom: 25px; font-weight: 700; }
-        .input-row { margin-bottom: 22px; }
-        .input-row label { display: block; margin-bottom: 8px; font-weight: 600; font-size: 13px; color: #475569; text-transform: uppercase; letter-spacing: 0.5px; }
-        .input-row input, .input-row select, .input-row textarea { width: 100%; padding: 13px; border: 1px solid #cbd5e1; border-radius: 4px; font-size: 15px; background-color: #f8fafc; transition: all 0.3s ease; }
-        .input-row input:focus, .input-row select:focus, .input-row textarea:focus { border-color: #0f172a; outline: none; background-color: #fff; box-shadow: 0 0 0 4px rgba(15,23,42,0.04); }
-        .input-row textarea { height: 110px; resize: none; }
-        .action-submit-btn { background: #0f172a; color: white; width: 100%; padding: 15px; border: none; font-size: 15px; font-weight: 700; border-radius: 4px; cursor: pointer; text-transform: uppercase; letter-spacing: 1px; transition: background 0.3s; }
-        .action-submit-btn:hover { background: #1e293b; }
-
-        /* Software Specialization Badges Matrix */
-        .tech-vault { background-color: #f1f5f9; text-align: center; }
-        .tech-flex { display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; margin-top: 40px; }
-        .tech-badge { background: white; padding: 15px 30px; border-radius: 4px; box-shadow: 0 4px 10px rgba(0,0,0,0.02); border: 1px solid #e2e8f0; font-weight: 700; color: #334155; font-size: 15px; }
-
-        /* Institutional Corporate Footer */
-        footer { background-color: #070a12; color: #475569; text-align: center; padding: 40px 24px; font-size: 14px; border-top: 4px solid #d4af37; }
-        footer p strong { color: #94a3b8; }
-
-        /* Persistent WhatsApp Access Float */
-        .sticky-whatsapp-bridge { position: fixed; bottom: 30px; right: 30px; background-color: #25d366; color: white; padding: 16px 24px; border-radius: 30px; font-weight: 700; text-decoration: none; box-shadow: 0 8px 25px rgba(37,211,102,0.3); z-index: 1000; font-size: 15px; display: flex; align-items: center; gap: 8px; transition: transform 0.2s; }
-        .sticky-whatsapp-bridge:hover { transform: scale(1.05); background-color: #20ba5a; }
-
-        /* Sophisticated UI Responsiveness */
-        @media (max-width: 992px) {
-            .gateway-split { grid-template-columns: 1fr; }
-            .hero-billboard h1 { font-size: 36px; }
-        }
-        @media (max-width: 768px) {
-            .master-top-bar { flex-direction: column; text-align: center; gap: 8px; }
-            nav { flex-direction: column; gap: 15px; }
-            nav ul { flex-wrap: wrap; justify-content: center; gap: 10px; }
-            nav ul li { margin: 0 10px; }
-        }
+        nav ul li { margin-left: 40px; }
+        nav ul li a { color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
+        nav ul li a:hover, nav ul li a.active { color: #e5c158; }
+        .nav-engagement-btn { background: #e5c158; color: #0c0f16 !important; padding: 12px 26px; border-radius: 2px; font-weight: 700 !important; }
+        .cinematic-hero { background: linear-gradient(rgba(12, 15, 22, 0.94), rgba(20, 26, 38, 0.88)), url('https://unsplash.com') no-repeat center center/cover; padding: 140px 24px; text-align: center; color: white; border-bottom: 4px solid #e5c158; }
+        .cinematic-hero h1 { font-size: 52px; font-weight: 800; line-height: 1.15; margin-bottom: 25px; letter-spacing: -1px; }
+        .cinematic-hero h1 span { color: #e5c158; font-weight: 300; }
+        .cinematic-hero p { font-size: 20px; color: #9ca3af; margin-bottom: 45px; max-width: 800px; margin-left: auto; margin-right: auto; font-weight: 300; }
+        .executive-metrics { display: flex; justify-content: center; gap: 70px; margin-top: 60px; flex-wrap: wrap; }
+        .metric-cell h3 { font-size: 36px; color: #e5c158; font-weight: 700; }
+        .metric-cell p { font-size: 12px; color: #9ca3af; text-transform: uppercase; letter-spacing: 1.5px; }
+        .main-wrapper { max-width: 1200px; margin: auto; padding: 100px 24px; }
+        .block-header { text-align: center; margin-bottom: 75px; }
+        .block-tag { font-size: 11px; text-transform: uppercase; color: #e5c158; letter-spacing: 3px; font-weight: 700; margin-bottom: 12px; display: block; }
+        .block-heading { font-size: 34px; font-weight: 800; color: #0c0f16; }
+        .matrix-blueprint { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 40px; }
+        .blueprint-card { background: #fff; padding: 55px 40px; border-radius: 4px; box-shadow: 0 4px 20px rgba(0,0,0,0.01); border: 1px solid #f3f4f6; position: relative; transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1); }
+        .blueprint-card::before { content: ''; position: absolute; top: 0; left: 0; width: 4px; height: 100%; background: #e5c158; transform: scaleY(0); transition: transform 0.3s ease; }
+        .blueprint-card:hover { transform: translateY(-10px); box-shadow: 0 30px 60px rgba(12,15,22,0.06); }
+        .blueprint-card:hover::before { transform: scaleY(1); }
+        .blueprint-card h3 { font-size: 22px; font-weight: 700; color: #0c0f16; margin-bottom: 18px; }
+        .blueprint-card p { color: #4b5563; font-size: 15.5px; }
+        .engine-vault { background-color: #f3f4f6; text-align: center; border-top: 1px solid #e5e7eb; border-bottom: 1px solid #e5e7eb; }
+        .engine-flex { display: flex; justify-content: center; gap: 24px; flex-wrap: wrap; margin-top: 45px; }
+        .engine-tag-badge { background: white; padding: 18px 36px; border-radius: 2px; border: 1px solid #e5e7eb; font-weight: 700; color: #374151; font-size: 14px; }
+        footer { background-color: #06080c; color: #4b5563; text-align: center; padding: 45px 24px; font-size: 13px; border-top: 1px solid rgba(229, 193, 88, 0.2); }
+        footer p strong { color: #9ca3af; }
+        .float-bridge-whatsapp { position: fixed; bottom: 35px; right: 35px; background-color: #25d366; color: white; padding: 16px 26px; border-radius: 4px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 30px rgba(37,211,102,0.25); z-index: 1000; font-size: 14px; text-transform: uppercase; }
+        @media (max-width: 992px) { .cinematic-hero h1 { font-size: 38px; } }
+        @media (max-width: 768px) { .prestige-top-bar { flex-direction: column; text-align: center; gap: 10px; } nav { flex-direction: column; gap: 20px; } nav ul { flex-wrap: wrap; justify-content: center; gap: 12px; } nav ul li { margin: 0 12px; } }
     </style>
 </head>
 <body>
 
-    <!-- Direct Identification Master Bar -->
-    <div class="master-top-bar">
-        <div>Institutional Practice: <strong>PRITI GARG & ASSOCIATES</strong></div>
-        <div class="comms-block">
+    <div class="prestige-top-bar">
+        <div>PRITI GARG & ASSOCIATES | Institutional Jurisprudence Office</div>
+        <div class="prestige-comms">
             <span>Direct Line: <a href="tel:+919897656169">+91 98976 56169</a></span>
             <span>Secure Mail: <a href="mailto:priti.garg.associates@gmail.com">priti.garg.associates@gmail.com</a></span>
-            <span><a href="https://wa.me" target="_blank">Instant Encrypted Chat</a></span>
         </div>
     </div>
 
-    <!-- Main Navigation Framework -->
     <nav>
-        PRITI GARG & <span>ASSOCIATES</span></div>
+        <a href="index.html" class="brand-signature">PRITI GARG & <span>ASSOCIATES</span></a>
         <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Expertise</a></li>
-            <li><a href="#process">Framework</a></li>
-            <li><a href="#contact" class="nav-cta">Onboard Firm</a></li>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Profile</a></li>
+            <li><a href="pricing.html">Pricing Structure</a></li>
+            <li><a href="contact.html" class="nav-engagement-btn">Contact Gateway</a></li>
         </ul>
     </nav>
 
-    <!-- Cinematic Structural Billboard (Whiz Inspired Layout) -->
-    <section id="home" class="hero-billboard">
+    <section class="cinematic-hero">
         <h1>High-Tier <span>Financial Architecture</span> & Statutory Law</h1>
         <p>Engineered tax optimization frameworks, bulletproof GST alignment strategies, and executive-level corporate accounting protocols for tier-one enterprises.</p>
+        <a href="contact.html" style="background: #e5c158; color: #0c0f16; padding: 18px 40px; text-decoration: none; text-transform: uppercase; font-weight: 700; font-size: 14px; letter-spacing: 1.5px; border-radius: 2px; display: inline-block;">Initiate Strategic Brief</a>
+        
+        <div class="executive-metrics">
+            <div class="metric-cell"><h3>Corporate</h3><p>Compliance Target</p></div>
+            <div class="metric-cell"><h3>Strict</h3><p>Data Isolation</p></div>
+            <div class="metric-cell"><h3>Absolute</h3><p>Audit Readiness</p></div>
+        </div>
+    </section>
+
+    <section class="main-wrapper">
+        <div class="block-header">
+            <span class="block-tag">Practice Mandates</span>
+            <h2 class="block-heading">Core Institutional Legal Fields</h2>
+        </div>
+        <div class="matrix-blueprint">
+            <div class="blueprint-card">
+                <h3>GST Compliance & System Design</h3>
+                <p>Meticulous statutory design covering enterprise GST registrations, return structuring, and audit representation.</p>
+            </div>
+            <div class="blueprint-card">
+                <h3>Advanced Corporate Taxation & ITR</h3>
+                <p>High-net-worth individual & enterprise tax architecture design, and meticulous regulatory notice mitigation management.</p>
+            </div>
+            <div class="blueprint-card">
+                <h3>Systemic Accounting & Corporate Auditing</h3>
+                <p>Standardized double-entry industrial ledger architecture, and end-to-end preparation for institutional audits.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="engine-vault">
+        <div class="main-wrapper" style="padding: 70px 24px;">
+            <span class="block-tag">Ecosystem Integrations</span>
+            <h3 style="font-size: 24px; color: #0c0f16; font-weight: 700;">Architectural Expertise Across Industrial Financial Engines</h3>
+            <div class="engine-flex">
+                <div class="engine-tag-badge">Tally Prime Enterprise</div>
+                <div class="engine-tag-badge">Zoho Books Systems</div>
+                <div class="engine-tag-badge">QuickBooks Corporate</div>
+                <div class="engine-tag-badge">Xero Architecture</div>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me." class="float-bridge-whatsapp" target="_blank">Secure WhatsApp Channel</a>
+
+    <footer>
+        <p>&copy; 2026 <strong>PRITI GARG & ASSOCIATES</strong> | Tax & Legal Advisory Board.</p>
+    </footer>
+
+</body>
+</html>
