@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | PRITI GARG & ASSOCIATES</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        body { background-color: #fcfdfe; color: #111827; line-height: 1.75; }
+        .prestige-top-bar { background-color: #07090e; color: #a1a1aa; padding: 16px 8%; display: flex; justify-content: space-between; align-items: center; font-size: 13px; border-bottom: 1px solid rgba(229, 193, 88, 0.25); }
+        .prestige-top-bar a { color: #e5c158; text-decoration: none; font-weight: 600; }
+        nav { background-color: #0c0f16; padding: 24px 8%; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        nav .brand-signature { color: #fff; font-size: 19px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; }
+        nav .brand-signature span { color: #e5c158; }
+        nav ul { list-style: none; display: flex; align-items: center; }
+        nav ul li { margin-left: 40px; }
+        nav ul li a { color: #9ca3af; text-decoration: none; font-size: 13px; font-weight: 600; text-transform: uppercase; letter-spacing: 1px; }
+        nav ul li a:hover, nav ul li a.active { color: #e5c158; }
+        .nav-engagement-btn { background: #e5c158; color: #0c0f16 !important; padding: 12px 26px; border-radius: 2px; font-weight: 700 !important; }
+        .page-header { background-color: #0f1219; color: white; padding: 60px 8%; border-bottom: 3px solid #e5c158; }
+        .page-header h1 { font-size: 36px; font-weight: 800; }
+        .page-header h1 span { color: #e5c158; }
+        .main-wrapper { max-width: 1200px; margin: auto; padding: 80px 24px; }
+        .split-architecture { display: grid; grid-template-columns: 1fr 1.1fr; gap: 60px; margin-top: 40px; }
+        .canvas-biography { background-color: #11151f; color: white; padding: 60px; border-radius: 4px; border: 1px solid rgba(229,193,88,0.15); }
+        .canvas-biography h3 { font-size: 28px; color: #e5c158; margin-bottom: 25px; }
+        .canvas-biography p { color: #d1d5db; font-size: 16px; margin-bottom: 22px; }
+        .canvas-engagement { background: #fff; padding: 60px; border-radius: 4px; border: 1px solid #e5e7eb; }
+        .form-row { margin-bottom: 24px; }
+        .form-row label { display: block; margin-bottom: 8px; font-weight: 700; font-size: 12px; color: #374151; text-transform: uppercase; }
+        .form-row input, .form-row select, .form-row textarea { width: 100%; padding: 14px; border: 1px solid #d1d5db; border-radius: 2px; font-size: 15px; background-color: #f9fafb; }
+        .form-row textarea { height: 110px; resize: none; }
+        .submit-executive-btn { background: #0c0f16; color: white; width: 100%; padding: 16px; border: none; font-size: 14px; font-weight: 700; border-radius: 2px; cursor: pointer; text-transform: uppercase; letter-spacing: 1.5px; }
+        footer { background-color: #06080c; color: #4b5563; text-align: center; padding: 45px 24px; font-size: 13px; margin-top: 60px; }
+    </style>
+</head>
+<body>
+
+    <div class="prestige-top-bar">
+        <div>PRITI GARG & ASSOCIATES | Institutional Jurisprudence Office</div>
+        <div>Direct Line: <a href="tel:+919897656169">+91 98976 56169</a></div>
+    </div>
+
+    <nav>
+        <a href="index.html" class="brand-signature">PRITI GARG & <span>ASSOCIATES</span></a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="about.html">About Profile</a></li>
+            <li><a href="pricing.html">Pricing Structure</a></li>
+            <li><a href="contact.html" class="active nav-engagement-btn">Contact Gateway</a></li>
+        </ul>
+    </nav>
+
+    <div class="page-header">
+        <h1>Secure <span>Gateway Portal</span></h1>
+    </div>
+
+    <section class="main-wrapper">
+        <div class="split-architecture">
+            <div class="canvas-biography">
+                <h3>Direct Channels</h3>
+                <p><strong>Phone Support:</strong> +91 98976 56169</p>
+                <p><strong>Secure Mailbox:</strong> priti.garg.associates@gmail.com</p>
+                <p><strong>Chamber Address:</strong> Corporate District Suite, Delhi NCR, India</p>
+            </div>
+
+            <div class="canvas-engagement">
+                <form onsubmit="dispatchSecureWhatsAppLead(event)">
+                    <div class="form-row">
+                        <label>Full Enterprise / Individual Legal Title</label>
+                        <input type="text" id="inpTitle" placeholder="Enter full name" required>
+                    </div>
+                    <div class="form-row">
+                        <label>Secure Contact Number</label>
+                        <input type="tel" id="inpPhone" placeholder="Enter contact number" required>
+                    </div>
+                    <div class="form-row">
+                        <label>Required Functional Architecture</label>
+                        <select id="inpDomain" required>
+                            <option value="">-- Choose Strategic Domain --</option>
+                            <option value="GST Structural Alignment">GST Structural Alignment Mandate</option>
+                            <option value="Corporate Tax & ITR Design">Corporate Tax & ITR Design Framework</option>
+                            <option value="System Ledger Accounting">System Ledger Accounting & Audit Ready</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <label>Brief Overview of Requirements</label>
+                        <textarea id="inpOverview" placeholder="Outline specific structural tax or compliance issues..." required></textarea>
+                    </div>
+                    <button type="submit" class="submit-executive-btn">Transmit Secure Engagement Brief</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 <strong>PRITI GARG & ASSOCIATES</strong> | All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function dispatchSecureWhatsAppLead(event) {
+            event.preventDefault();
+            const legalTitle = document.getElementById('inpTitle').value;
+            const legalContact = document.getElementById('inpPhone').value;
+            const structuralDomain = document.getElementById('inpDomain').value;
+            const caseOverview = document.getElementById('inpOverview').value;
+            const targetCommsNode = "919897656169"; 
+
+            const dataString = 
+                `*SECURE WEB GATEWAY TRANSACTION*%0A` +
+                `----------------------------------------%0A` +
+                `*Entity Name:* ${encodeURIComponent(legalTitle)}%0A` +
+                `*Secure Comms No:* ${encodeURIComponent(legalContact)}%0A` +
+                `*Strategic Domain:* ${encodeURIComponent(structuralDomain)}%0A` +
+                `*Requirement Brief:* ${encodeURIComponent(caseOverview)}%0A` +
+                `----------------------------------------%0A` +
+                `_Dispatched via Encrypted Client Interface System._`;
+            
+            window.open(`https://wa.me{targetCommsNode}?text=${dataString}`, '_blank');
+        }
+    </script>
+
+</body>
+</html>
